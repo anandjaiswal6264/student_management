@@ -1,0 +1,178 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#c0eff5;
+    display:flex;
+    gap:40px;
+    padding:40px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.phone{
+    width:330px;
+    height:650px;
+    border:3px solid #111;
+    border-radius:35px;
+    overflow:hidden;
+    background:white;
+    padding:10px;
+}
+
+/* Home Screen */
+
+.home{
+    width:100%;
+    height:100%;
+    background-image:url("https://images.pexels.com/photos/414171/pexels-photo-414171.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    border-radius:25px;
+    position:relative;
+}
+
+/* Lock Screen */
+
+.lock{
+    width:100%;
+    height:100%;
+    background:#444;
+    border-radius:25px;
+}
+
+/* WhatsApp Screen */
+
+.whatsapp{
+    width:100%;
+    height:100%;
+    background:#ece5dd;
+    border-radius:25px;
+}
+
+/* Status Bars */
+
+.status,
+.lock-screen,
+.whatsapp-screen{
+    display:flex;
+    justify-content:space-between;
+    padding:15px;
+    font-weight:bold;
+    color:white;
+}
+
+/* Search Bar */
+
+.search{
+    width:90%;
+    height:40px;
+    margin:20px auto;
+    background:rgba(255,255,255,0.8);
+    border:2px solid #000;
+    border-radius:20px;
+    text-align:center;
+    line-height:36px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.lock{
+    height:100%;
+    background:url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800") center/cover;
+    color:white;
+    position:relative;
+    text-align:center;
+    border-radius:25px;
+}
+
+.time{
+    margin-top:80px;
+    font-size:70px;
+    font-weight:bold;
+}
+
+.date{
+    font-size:22px;
+}
+
+.lock-icon{
+    position:absolute;
+    bottom:30px;
+    width:100%;
+    font-size:28px;
+} 
+
+
+
+.whatsapp{
+    background:white;
+    height:100%;
+    position:relative;
+    border-radius:25px;
+    overflow:hidden;
+}
+
+.header{
+    background:#075E54;
+    color:white;
+    padding:15px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.chat{
+    display:flex;
+    align-items:center;
+    padding:15px;
+    border-bottom:1px solid #ddd;
+}
+
+.avatar{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:#25D366;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-right:15px;
+    font-weight:bold;
+}
+
+.info{
+    flex:1;
+}
+
+.name{
+    font-weight:bold;
+}
+
+.msg{
+    color:#666;
+    font-size:14px;
+}
+
+.time2{
+    color:green;
+    font-size:12px;
+}
+
+.bottom{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    display:flex;
+    justify-content:space-around;
+    background:#f5f5f5;
+    padding:15px 0;
+    border-top:1px solid #ddd;
+    font-weight:bold;
+    
+}  
